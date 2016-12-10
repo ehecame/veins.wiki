@@ -9,4 +9,5 @@ Cooperativa en formación: busca construir colectivamente una cobertura legal y 
 
 
 [**Fase 1:** Sitio Informativo](http://github.com)
+
 [**Fase 2:** CoopLabora 0.1b (Piloto) ](http://github.com)
