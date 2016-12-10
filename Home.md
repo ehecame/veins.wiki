@@ -1,9 +1,11 @@
 # via
 ## Veïns i Anfitrions
 
+Cooperativa en formación: busca construir colectivamente una cobertura legal y fiscal para los ciudadanos productores independientes de Barcelona
+
 ### [CoopLabora](https://github.com/ehecame/veins/wiki/cooplabora)
 
-Cooperativa en formación: busca construir colectivamente una cobertura legal y fiscal para los ciudadanos productores independientes de Barcelona
+Plataforma en línea para apoyar la economía y organización de vecinos de Barcelona.
 
 
 
