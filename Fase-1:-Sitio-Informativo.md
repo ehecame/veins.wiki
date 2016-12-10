@@ -53,8 +53,8 @@ Incluirá una descripción escrita e ilustrada de la idea actual de la plataform
 ### Plantillas a Desarrollar:
 1. [Plantilla General](https://github.com/ehecame/veins/wiki/Fase-1:-Plantillas:-Plantilla-General)
 1. [Inicio](https://github.com/ehecame/veins/wiki/Fase-1:-Plantillas:-Inicio)
-1. [Manifiesto](https://github.com/ehecame/veins/wiki/)
-1. [CoopLabora](https://github.com/ehecame/veins/wiki/)
-1. [Participa](https://github.com/ehecame/veins/wiki/)
-1. [Noticias](https://github.com/ehecame/veins/wiki/)
+1. [Manifiesto](https://github.com/ehecame/veins/wiki/Fase-1:-Plantillas:-Manifiesto)
+1. [CoopLabora](https://github.com/ehecame/veins/wiki/Fase-1:-Plantillas:-Cooplabora)
+1. [Participa](https://github.com/ehecame/veins/wiki/Fase-1:-Plantillas:-Participa)
+1. [Noticias](https://github.com/ehecame/veins/wiki/Fase-1:-Plantillas:-Noticias)
 1. [Contacto   ](https://github.com/ehecame/veins/wiki/Fase-1:-Plantillas:-Contacto)
