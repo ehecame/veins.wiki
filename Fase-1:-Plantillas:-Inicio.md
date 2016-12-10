@@ -4,10 +4,12 @@
 
 1. Portada
 1. Intro
-1. Noticias
+1. Noticias: Twitter
 1. CoopLabora
 1. Participa
+1. Noticias: Entradas
 1. Contacto
+
 
 
 
@@ -26,11 +28,13 @@
 Texto síntesis de Manifiesto: 3 párrafos breves
 Botón a Manifiesto
 
-3 Puntos: Ícono, Título, Párrafo: Todos ligan a su Sección correspondiente en "Manifiesto"
+## Tres Puntos
+
+**Ícono, Título, Párrafo: Todos ligan a su Sección correspondiente en "Manifiesto"**
+
 - Movilización
 - Cooperativa
 - Proceso Jurídico
-
 
 
 ### 3. Noticias: Twitter 
@@ -51,8 +55,14 @@ Botón a Manifiesto
 
 
 
-### 1.5.2 Noticias: Entradas Destacadas / Recientes
+### 6. Noticias: Entradas Destacadas / Recientes
 
 - Tres Entradas publicadas en esta web. 
 - Si existen Entradas Destacadas, se muestran estas primero
 - De quedar espacio, se mostrarán las más recientes.
+
+### 7. Contacto:
+
+- E-mail
+- Formulario de Contacto
+- Enlace a Redes Sociales
