@@ -5,6 +5,7 @@
 - Área Principal
    - Espacio para Despliegue de Contenidos
 - Barra Lateral
+   - Visible en todas las plantillas menos: Inicio
    - Noticias
       - Un listado de Entradas publicadas en esta web. Si existen Entradas Destacadas, se muestran éstas primero y, de quedar espacio, se muestran las más recientes.
    - Llamado a la Acción
