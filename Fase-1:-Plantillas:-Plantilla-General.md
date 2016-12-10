@@ -6,7 +6,7 @@
    - Espacio para Despliegue de Contenidos
 - Barra Lateral
    - Noticias
-      - Un listado de Entradas publicadas en esta web. Si existen Entradas Destacadas, se muestran estas primero y, de quedar espacio, se mostrarán las más recientes.
+      - Un listado de Entradas publicadas en esta web. Si existen Entradas Destacadas, se muestran éstas primero y, de quedar espacio, se muestran las más recientes.
    - Llamado a la Acción
       - p.ej. "Inscríbete a la Lista de Correos"
 - Pie de Página
