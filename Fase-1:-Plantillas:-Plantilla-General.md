@@ -1,5 +1,12 @@
 # Plantilla General
-   - Cabecera
-   - Área Principal
-   - Barra Lateral
-   - Pie de Página
+- Cabecera
+   - Logotipo
+   - Menú
+- Área Principal
+   - Espacio para Despliegue de Contenidos
+- Barra Lateral
+   - Noticias
+   - Llamado a la Acción
+      - p.ej. "Inscríbete a la Lista de Correos"
+- Pie de Página
+   - Enlaces a Redes Sociales
