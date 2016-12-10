@@ -1,0 +1,3 @@
+   - Entradas Destacadas
+   - Entradas en orden cronológico
+   - Twitter
