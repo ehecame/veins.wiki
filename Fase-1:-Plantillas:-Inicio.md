@@ -1,5 +1,7 @@
 # Plantillas: Inicio
 
+### Secciones:
+
 1. Portada
 1. Intro
 1. Noticias
@@ -8,6 +10,8 @@
 1. Contacto
 
 
+
+### Información:
 
 ### 1. Portada
 
