@@ -1,0 +1,4 @@
+- Invitación a participar
+   - Comunicar modos de participación en planeación
+   - Registro a Lista de Correos
+   - Enlaces de Redes Sociales
