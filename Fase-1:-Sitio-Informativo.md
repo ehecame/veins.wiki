@@ -1,11 +1,6 @@
 # via
 ## Veïns i Anfitrions
-
-
-
-
-# Fase 1
-
+### Fase 1
 
 
 ## Objetivos:
@@ -45,11 +40,21 @@ Incluirá una descripción escrita e ilustrada de la idea actual de la plataform
    - Página de introducción en la que se resumen las distintas áreas del sitio y se comunican las noticias más recientes.
 1. Manifiesto
    - Contexto, posicionamiento, iniciativa
+1. CoopLabora
+   - Introducción a Concepto de Plataforma en línea
 1. Participa
-   - Invitación a participar
-   - Comunicar modos de participación en planeación
-   - Registro a Lista de Correos
-   - Enlaces de Redes Sociales
+   - Invitación a participar y Lista de Correos
+1. Noticias
+   - Actualiaciones relevantes. Twitter.
+1. Contacto
+   - Formulario de contacto, redes sociales, Lista de Correos
 
 
-[Ver Información](https://github.com/ehecame/veins/wiki/Informaci%C3%B3n)
+### Plantillas a Desarrollar:
+
+1. [Inicio](https://github.com/ehecame/veins/wiki/)
+1. [Manifiesto](https://github.com/ehecame/veins/wiki/)
+1. [CoopLabora](https://github.com/ehecame/veins/wiki/)
+1. [Participa](https://github.com/ehecame/veins/wiki/)
+1. [Noticias](https://github.com/ehecame/veins/wiki/)
+1. [Contacto   ](https://github.com/ehecame/veins/wiki/)
