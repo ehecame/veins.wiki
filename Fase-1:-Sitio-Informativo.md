@@ -4,7 +4,8 @@
 
 # Enlace:
 
-[Boceto de interacción (basado en scroll en swipe)](http://dev.kernspaltung.xyz/utils/scroll-trip/)
+[Wireframe (esquema de página)]:http://dev.kernspaltung.xyz/via/via.png
+[Boceto de interacción (basado en scroll en swipe)](http://dev.kernspaltung.xyz/via/scroll-trip/)
 
 
 
