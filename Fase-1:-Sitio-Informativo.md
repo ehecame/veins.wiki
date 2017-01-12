@@ -53,6 +53,11 @@ Incluirá una descripción escrita e ilustrada de la idea actual de la plataform
    - Invitación a participar y Lista de Correos
 1. Noticias
    - Actualiaciones relevantes. Twitter.
+1. Partners
+   - Texto que explique los tipos de partners que hay
+   - Listado:
+     - Organizaciones
+     - Autoridades
 1. Contacto
    - Formulario de contacto, redes sociales, Lista de Correos
 
@@ -64,4 +69,5 @@ Incluirá una descripción escrita e ilustrada de la idea actual de la plataform
 1. [CoopLabora](https://github.com/ehecame/veins/wiki/Fase-1:-Plantillas:-Cooplabora)
 1. [Participa](https://github.com/ehecame/veins/wiki/Fase-1:-Plantillas:-Participa)
 1. [Noticias](https://github.com/ehecame/veins/wiki/Fase-1:-Plantillas:-Noticias)
+1. Partners
 1. [Contacto   ](https://github.com/ehecame/veins/wiki/Fase-1:-Plantillas:-Contacto)
