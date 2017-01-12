@@ -2,6 +2,12 @@
 ## Veïns i Anfitrions
 ### Fase 1
 
+# Enlace:
+
+[Boceto de interacción (basado en scroll en swipe)](http://dev.kernspaltung.xyz/utils/scroll-trip/)
+
+
+
 
 ## Objetivos:
 
