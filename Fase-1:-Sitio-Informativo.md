@@ -4,8 +4,8 @@
 
 # Enlace:
 
-[Wireframe (esquema de página)](http://dev.kernspaltung.xyz/via/via.png)
-[Boceto de interacción (basado en scroll en swipe)](http://dev.kernspaltung.xyz/via/scroll-trip/)
+- [Wireframe (esquema de página)](http://dev.kernspaltung.xyz/via/via.png)
+- [Boceto de interacción (scroll y swipe)](http://dev.kernspaltung.xyz/via/scroll-trip/)
 
 
 
